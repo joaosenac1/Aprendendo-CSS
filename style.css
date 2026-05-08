@@ -1,0 +1,108 @@
+/* corpo do site */
+body {
+    margin:0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /* escolha de fonte */
+    background-color: rgb(255, 252, 246);
+}
+/* cabeçalho */
+header {
+    margin:15px;
+    background-color:rgb(101, 19, 168);
+    color:rgb(0, 0, 0);
+    text-align: center;
+    padding:50px;
+}
+/* Menu */
+nav {
+    margin: 50px;
+}
+
+nav a {
+    color:rgb(0, 0, 0);
+    text-decoration: none;
+    margin:20px;
+}
+
+nav a:hover {
+    text-decoration-line: underline; /* decoração linha */
+    color:rgb(182, 16, 16);
+}
+/* Conteudo principal */
+main {
+    padding:15px;
+}
+/* seções */
+section {
+    background-color:rgb(255, 255, 255);
+    margin-bottom:25px;
+    border-radius:30px;
+    border: 1px solid black;
+}
+/* titulos */
+h1 {
+    margin: 3;
+    color: cadetblue;
+    text-align: center;
+}
+
+h2 {
+    margin: 5;
+    color: crimson;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+/* listas */
+ul,ol {
+    padding-left:  150px;
+
+}
+/* imagens */
+img {
+    max-width: 40%;
+    border-radius: 20px;
+}
+/* tabela */
+table {
+    width: 100%;
+    border: 10px slateblue;
+    border-collapse: collapse;
+    
+    
+}
+
+th,td {
+    padding: 25px;
+    text-align: center;
+}
+th{
+    background-color: rgb(101, 19, 168);
+    color: rgb(0, 255, 191);
+}
+/* formulario */
+form {
+    display: block;
+}
+input, textarea{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 1px;
+}
+
+button:hover {
+    background-color: crimson;
+    color: cadetblue;
+
+}
+
+/* rodape */
+footer{
+    background-color: chocolate;
+    color: cornflowerblue;
+    text-align: center;
+    padding: 15px;
+}
